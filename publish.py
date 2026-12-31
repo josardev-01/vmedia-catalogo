@@ -4,9 +4,11 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 import cinema
+import latino
+import re
 
 path = Path(__file__).with_name('movies.json')
-fields = set('id name year genre group country lang quality duration url poster credit provider slug meta sources added'.split())
+fields = set('id name year genre group country lang quality duration url poster description credit provider slug meta sources added'.split())
 
 def validate(data):
     ids = set()
@@ -18,6 +20,15 @@ def validate(data):
         ids.add(row['id'])
         for url in [row['url'], *row.get('sources', [])]:
             p = urlsplit(url)
+            if p.netloc == 'mdstrm.com':
+                if (url != 'https://mdstrm.com'+p.path or not re.fullmatch('/video/[0-9a-f]{24}[.]m3u8',p.path)
+                    or row.get('country')!='CL' or row.get('provider')!='cinetecacl'):
+                    raise ValueError('Video chileno no reconocido')
+                continue
+            if p.netloc == 'archive.org':
+                if url not in {'https://archive.org/download/'+latino.ARCHIVE+'/'+latino.quote(name,safe='') for name in latino.ARGENTINA}:
+                    raise ValueError('Archivo no seleccionado')
+                continue
             if (p.scheme != 'https' or p.netloc not in cinema.HOSTS + ('streaming.rtvc.gov.co',)
                     or p.query or p.fragment or not p.path.endswith(('.mp4', '.m3u8'))):
                 raise ValueError('Origen de video no permitido')
@@ -29,14 +40,20 @@ if __name__ == '__main__':
     validate(data)
     now = int(time.time())
     rows, stats = cinema.collect(data['items'], now // cinema.INTERVAL)
+    extra, report = latino.discover(data['items'] + rows, now // cinema.INTERVAL)
+    rows.extend(extra)
+    print('Cine latinoamericano',report)
+    for key in ('indexes','errors','checked'):
+        stats[key]+=report[key]
     if not stats['indexes']:
         raise RuntimeError('Ningún índice respondió. Se conserva el catálogo anterior.')
     added = cinema.merge(data, rows[:500-len(data['items'])])
     validate(data)
-    data.update(version=now, updated=now)
+    data.update(version=now, updated=now, release="6.7")
     print(dict(stats, added=added, films=len(data['items'])))
     body = json.dumps(data,ensure_ascii=False,indent=2)+'\n'
     if len(body.encode()) > 1800000:
         raise ValueError('Excede el límite de la aplicación')
     path.write_text(body,encoding='utf8')
+
 

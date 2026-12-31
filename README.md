@@ -5,3 +5,9 @@
 El flujo de GitHub Actions revisa fuentes públicas de películas cada seis horas. Solo se guardan fichas y enlaces. Los servidores de origen controlan la disponibilidad regional y pueden retirar videos. La fecha de revisión no garantiza que todos los enlaces sigan activos. El catálogo conserva la última versión si todos los índices fallan.
 
 Para ejecutar una revisión manual, abrí Actions → Actualizar cine → Run workflow. En local, ejecutá python3 publish.py con Python 3.11 o posterior.
+
+## Catálogo 6.7
+
+El ciclo incluye la [Cineteca Nacional de Chile](https://cinetecanacional.gob.cl/cineteca-online/) y una [selección argentina](https://archive.org/details/peliculas-argentinas_202508). El índice chileno se recorre por lotes de tres páginas. Solo se toman enlaces HLS publicados por el reproductor de la ficha, sin guardar parámetros temporales. Se exigen largometrajes de ficción, idioma español informado por la fuente, al menos una hora de video, manifiesto completo y una variante HD. Se prueban segmentos iniciales y finales. La colección argentina se limita a los archivos probados individualmente. No se incorporan de forma automática todas las subidas de terceros.
+
+La primera selección se comprobó desde una conexión identificada como paraguaya. Las tareas posteriores se ejecutan en GitHub, cuya ubicación puede variar. La comprobación de un fragmento no garantiza la reproducción completa ni la disponibilidad futura. Las fichas multilingües pueden incluir otros idiomas. Las películas permanecen en sus servidores originales. Vmedia 6.6.1 admite este formato sin reinstalar la aplicación.
