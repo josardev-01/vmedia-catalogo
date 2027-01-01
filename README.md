@@ -27,3 +27,7 @@ Se añaden Filmelier TV LATAM, TodoCine, Adrenalina Pura TV Latam, Cine Mexicano
 ## Vmedia 7.1
 
 Se agregan Cine Emoción, Cine de Acción Total, RPLAY y Solo Películas Familiares. La selección incluye además enlaces anteriores a la ventana de novedades RSS verificados mediante oEmbed. Una fecha de publicación vacía significa que el dato no estaba disponible. El filtro desde 2022 usa el año de la obra, nunca la fecha de subida. La confirmación de oEmbed no implica disponibilidad regional ni calidad HD.
+
+## Vmedia 7.2
+
+La selección argentina incluye emisiones de películas desde 2010, con posibles entrevistas. Se comprobó una muestra de video y presencia de pista de audio por archivo antes de incluirlo. Quiver Distribution y Cine de Emoción se suman al seguimiento de canales. El campo audioBasis distingue idioma anunciado, estimado y sin variante confirmada. Estrenos reúne títulos con año de obra identificado desde 2022.

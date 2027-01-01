@@ -17,6 +17,8 @@ PELICULAT='UCJY7JmHLBUe5Ky9D1y1oDuw'
 TODO='UCNaBqvbgUDVSP3TLLolknwg'
 CHANNELS.extend([FILMELIER,ADRENALINA,MEXICO,PELICULAT,TODO,'UCBAUv-QdqJBgDRVLdQljxlg'])
 CHANNELS.extend(["UCL8GTtYrEmGpBc2W3P-w4Ig","UC4kR3HCF98GPTQmH60CXwDA","UCJB6rdSAggdYuiUENrAzvAQ","UCc4YMVGu3MygxfS74Jo9hhw"])
+EXTRA72=('UCxdD-ckuUp3VieB7UgGuw6w','UCzuNwoTQ-JO6mvjR2HruIxA')
+CHANNELS.extend(EXTRA72)
 # Año de la película, nunca fecha de publicación del canal.
 YEARS={'TiPbWrTWX28':2022,'i26CpF7Cxek':2021,'ziNRJJf9Shk':2023,
        'osdGQmwA4sA':2023,'9Qy0q75zUfI':2022,'suA5f310ivk':2021,
@@ -27,6 +29,24 @@ YEARS.update({'xBX44Gx5-qg':2023,'ePE6DdMK5ek':2022,'ipLAWd0cmO8':2022,
 
 # El reproductor integrado rechazó estas versiones en Android.
 EXCLUDED=['2mIbdsS4zhc']
+YEARS.update({'7ajmQl1ShFA':2023,'ZqZJnV3znrQ':2021,'wWZMoV7ochQ':2021,
+              'e4QCpQWpJsE':2021,'xpmgDJ9wL_A':2021,'xwKe7eI646Q':2018,
+              'rPOc5Q4ZlHI':2013,'d93JDigyhYw':2023,'V8jHepBPfGM':2020,
+              'ZLO7TxlvLzE':2015,'1kGZUHwdtUg':2018})
+
+YEARS.update({'96tgd33_cGU':2019,'_fOYtmgMw7o':2024})
+
+def enrich(x):
+    if x['video']=='96tgd33_cGU':x['name']='El fanático'
+    if x['video'] in YEARS:x['year']=YEARS[x['video']]
+    if re.search(r'\blatino\b',normalize(x['title'])):
+        x['audioBasis']='Latino anunciado en el título del canal. Pista sin verificar.'
+    elif x['latino']:
+        x['audioBasis']='Latino estimado por procedencia. Pista sin verificar.'
+    else:
+        x['audioBasis']='Español sin variante regional confirmada.'
+    return x
+
 def get(url):
     with urlopen(url,timeout=12) as r:
         b=r.read(1500001)
@@ -42,6 +62,7 @@ def entries(ch):
         title=e.findtext('{*}title','')
         if e.findtext('{*}channelId')!=ch or not re.fullmatch('[a-zA-Z0-9_-]{11}',vid):continue
         if vid in EXCLUDED:continue
+        if ch in EXTRA72 and vid in ('dVkwhK1dqi0','mDiYW6R_Mz4'):continue
         norm=normalize(title)
         if re.search(r'\b(trailer|teaser|shorts?|escena|parte|episodio|capitulo|t\d+|documental|resumen|serie|castellano|subtitulad\w*|clip|avance|concierto|temporada)\b',norm):continue
         if re.search(r'\b(en vivo|24 horas|directo|maraton|spot|teaser|escenas|avance|short|series)\b',norm):continue
@@ -56,7 +77,7 @@ def entries(ch):
             name=actual[1].strip()
         if ch in (FILMELIER,ADRENALINA):
             name=re.split(r' con [A-ZÁÉÍÓÚ]{3}',name)[0].strip()
-        if ch in CHANNELS[-4:]:
+        if ch in CHANNELS[15:]:
             name=re.sub(r'\s*\((?:19|20)\d\d\)$','',name).strip()
             name=re.sub(r'[\U0001F000-\U0001FAFF\u2600-\u27ff\ufe0f\u200d]+','',name).strip()
             if not name or 'pelicula completa' in normalize(name):continue
@@ -87,6 +108,6 @@ if __name__=='__main__':
         for x,ok in zip(fresh,pool.map(check,fresh)):
             if ok:known[x['video']]=x
     if not known:raise RuntimeError('Sin videos')
-    rows=sorted(known.values(),key=lambda x:(x.get('year',0)>=2020,x['latino'],x.get('year',0),x['published']),reverse=True)[:500]
+    rows=sorted(map(enrich,known.values()),key=lambda x:(x.get('year',0)>=2020,x['latino'],x.get('year',0),x['published']),reverse=True)[:500]
     print('Candidatos',len(rows))
     p.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf8')

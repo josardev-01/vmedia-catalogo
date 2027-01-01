@@ -21,7 +21,7 @@ class Cine(unittest.TestCase):
         self.assertGreater(len(approved),10)
         validate({'items':approved})
         for film in approved:
-            self.assertGreaterEqual(film['year'],2019)
+            self.assertGreaterEqual(film['year'],2010)
             self.assertGreaterEqual(film['duration'],3600)
             self.assertGreaterEqual(int(film['quality'][:-1]),720)
         with self.assertRaises(ValueError):

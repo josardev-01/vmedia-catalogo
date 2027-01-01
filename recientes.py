@@ -23,7 +23,7 @@ def build(item, spec):
     title=spec['title']
     seconds=int(spec['duration'])
     height=int(spec['height'])
-    if not title.strip() or height<720 or seconds<3600 or spec['year']<2019:
+    if not title.strip() or height<720 or seconds<3600 or spec['year']<2010:
         raise ValueError('Ficha incompleta')
     row=dict(id='cine68_'+hashlib.sha256(url.encode()).hexdigest()[:24],name=title,
              year=spec['year'],group='Películas',provider='cine68',country=spec['country'],

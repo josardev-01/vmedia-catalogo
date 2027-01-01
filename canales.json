@@ -6,7 +6,8 @@
     "channel": "Filmelier TV LATAM",
     "latino": true,
     "published": "2026-12-26T01:00:11+00:00",
-    "year": 2023
+    "year": 2023,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "4ZvNTMomDZM",
@@ -15,7 +16,8 @@
     "channel": "TodoCine",
     "latino": true,
     "published": "2026-12-25T22:00:39+00:00",
-    "year": 2023
+    "year": 2023,
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "osdGQmwA4sA",
@@ -24,7 +26,8 @@
     "channel": "Filmelier TV LATAM",
     "latino": true,
     "published": "2026-12-24T01:00:09+00:00",
-    "year": 2023
+    "year": 2023,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "xBX44Gx5-qg",
@@ -33,7 +36,18 @@
     "channel": "Solo Peliculas Familiares",
     "latino": true,
     "published": "2023-12-29T13:20:27+00:00",
-    "year": 2023
+    "year": 2023,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
+  },
+  {
+    "name": "Mi Ángel",
+    "video": "d93JDigyhYw",
+    "title": "Mi Ángel (2023) | Película Completa en Español Latino | Terror & Suspenso",
+    "channel": "Quiver Distribution Películas",
+    "latino": true,
+    "published": "",
+    "year": 2023,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "TiPbWrTWX28",
@@ -42,7 +56,8 @@
     "channel": "Filmelier TV LATAM",
     "latino": true,
     "published": "2026-12-28T01:00:08+00:00",
-    "year": 2022
+    "year": 2022,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "9Qy0q75zUfI",
@@ -51,7 +66,8 @@
     "channel": "Filmelier TV LATAM",
     "latino": true,
     "published": "2026-12-21T01:00:07+00:00",
-    "year": 2022
+    "year": 2022,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "04T9upDkAmA",
@@ -60,7 +76,8 @@
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": true,
     "published": "2026-12-12T01:00:33+00:00",
-    "year": 2022
+    "year": 2022,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "ipLAWd0cmO8",
@@ -69,7 +86,8 @@
     "channel": "Cine De Acción Total",
     "latino": true,
     "published": "2026-12-08T20:00:14+00:00",
-    "year": 2022
+    "year": 2022,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "qu3UDbJqHCI",
@@ -78,7 +96,8 @@
     "channel": "Filmelier TV LATAM",
     "latino": true,
     "published": "2026-12-07T15:18:53+00:00",
-    "year": 2022
+    "year": 2022,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "EtPXTKW6sac",
@@ -87,7 +106,8 @@
     "channel": "Cine+ (Películas Completas En Español Latino)",
     "latino": true,
     "published": "",
-    "year": 2022
+    "year": 2022,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "i26CpF7Cxek",
@@ -96,7 +116,8 @@
     "channel": "Filmelier TV LATAM",
     "latino": true,
     "published": "2026-12-27T01:00:11+00:00",
-    "year": 2021
+    "year": 2021,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "suA5f310ivk",
@@ -105,7 +126,18 @@
     "channel": "Filmelier TV LATAM",
     "latino": true,
     "published": "2026-12-10T01:00:07+00:00",
-    "year": 2021
+    "year": 2021,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
+  },
+  {
+    "video": "e4QCpQWpJsE",
+    "title": "La Niña que se Escapó (2021) | Película Completa en Español Latino | Thriller Psicológico",
+    "name": "La Niña que se Escapó",
+    "channel": "Quiver Distribution Películas",
+    "latino": true,
+    "published": "2026-01-12T20:00:37+00:00",
+    "year": 2021,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "NvadqMS1_sg",
@@ -114,7 +146,8 @@
     "channel": "Filmelier TV LATAM",
     "latino": true,
     "published": "",
-    "year": 2021
+    "year": 2021,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "AZJt4F3zx8E",
@@ -123,7 +156,8 @@
     "channel": "Adrenalina Pura TV Latam",
     "latino": true,
     "published": "",
-    "year": 2021
+    "year": 2021,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "6xu8FPsl4XM",
@@ -132,7 +166,8 @@
     "channel": "Filmelier TV LATAM",
     "latino": true,
     "published": "",
-    "year": 2021
+    "year": 2021,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "yfxGRYjLdwc",
@@ -141,7 +176,8 @@
     "channel": "Filmelier TV LATAM",
     "latino": true,
     "published": "",
-    "year": 2021
+    "year": 2021,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "JpPOpqG5Ir0",
@@ -150,7 +186,8 @@
     "channel": "Cine De Acción Total",
     "latino": true,
     "published": "",
-    "year": 2021
+    "year": 2021,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "m59ZHGpryQU",
@@ -159,7 +196,8 @@
     "channel": "Cine De Acción Total",
     "latino": true,
     "published": "",
-    "year": 2021
+    "year": 2021,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "JC4ETlTpXKw",
@@ -168,7 +206,8 @@
     "channel": "TodoCine",
     "latino": true,
     "published": "2026-12-27T22:00:08+00:00",
-    "year": 2020
+    "year": 2020,
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "yitVEn3ohus",
@@ -177,7 +216,8 @@
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": true,
     "published": "2026-12-25T01:00:11+00:00",
-    "year": 2020
+    "year": 2020,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "cczOZEMqJPw",
@@ -186,7 +226,18 @@
     "channel": "Adrenalina Pura TV Latam",
     "latino": true,
     "published": "",
-    "year": 2020
+    "year": 2020,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
+  },
+  {
+    "name": "Los intrusos",
+    "video": "V8jHepBPfGM",
+    "title": "Los intrusos con MAISIE WILLIAMS - Película completa en español latino - Terror | Adrenalina Pura TV",
+    "channel": "Adrenalina Pura TV Latam",
+    "latino": true,
+    "published": "",
+    "year": 2020,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "62SkNoxHqpI",
@@ -195,7 +246,8 @@
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
     "published": "2026-12-20T01:00:07+00:00",
-    "year": 2024
+    "year": 2024,
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "cJUN6vtF0Jw",
@@ -204,7 +256,8 @@
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
     "published": "2026-12-08T15:28:35+00:00",
-    "year": 2024
+    "year": 2024,
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "0Oxsep43j4s",
@@ -213,7 +266,18 @@
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
     "published": "2026-12-23T01:00:08+00:00",
-    "year": 2023
+    "year": 2023,
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "7ajmQl1ShFA",
+    "title": "Dioses del Abismo (2023) – Película Completa en Español | Terror y Ciencia Ficción",
+    "name": "Dioses del Abismo",
+    "channel": "Quiver Distribution Películas",
+    "latino": false,
+    "published": "2026-12-11T19:00:15+00:00",
+    "year": 2023,
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "bWP4Mo6rWWA",
@@ -222,7 +286,8 @@
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
     "published": "2026-12-09T01:00:07+00:00",
-    "year": 2023
+    "year": 2023,
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "ePE6DdMK5ek",
@@ -231,7 +296,48 @@
     "channel": "Cine De Acción Total",
     "latino": false,
     "published": "2026-12-11T20:00:22+00:00",
-    "year": 2022
+    "year": 2022,
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "xpmgDJ9wL_A",
+    "title": "CRISIS | Película Completa en Español (Thriller de Suspenso) | Gary Oldman & Evangeline Lilly",
+    "name": "CRISIS",
+    "channel": "Quiver Distribution Películas",
+    "latino": false,
+    "published": "2026-07-04T19:00:19+00:00",
+    "year": 2021,
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "ZqZJnV3znrQ",
+    "title": "El Señor de los Lobos (2021) | Acción & Ciencia Ficción | Película Completa",
+    "name": "El Señor de los Lobos",
+    "channel": "Quiver Distribution Películas",
+    "latino": false,
+    "published": "2026-04-04T20:00:00+00:00",
+    "year": 2021,
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "wWZMoV7ochQ",
+    "title": "Agente Revelación (2021) | Acción & Ciencia Ficción | Película Completa",
+    "name": "Agente Revelación",
+    "channel": "Quiver Distribution Películas",
+    "latino": false,
+    "published": "2026-03-14T21:00:00+00:00",
+    "year": 2021,
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "name": "El Silbón: Orígenes",
+    "video": "1kGZUHwdtUg",
+    "title": "El Silbón: Orígenes - Película completa en español latino - Película de Terror | Adrenalina Pura TV",
+    "channel": "Adrenalina Pura TV Latam",
+    "latino": true,
+    "published": "",
+    "year": 2018,
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "HXIkwoV0d5Y",
@@ -239,7 +345,8 @@
     "name": "Narco Contra Monjas",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2027-01-01T18:00:05+00:00"
+    "published": "2027-01-01T18:00:05+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "y-QpkgnZ9E4",
@@ -247,7 +354,8 @@
     "name": "Los límites de la verdad",
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": true,
-    "published": "2027-01-01T01:00:20+00:00"
+    "published": "2027-01-01T01:00:20+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "fhs_yizgs4A",
@@ -255,7 +363,8 @@
     "name": "El apagón",
     "channel": "Filmelier TV LATAM",
     "latino": true,
-    "published": "2026-12-31T01:00:07+00:00"
+    "published": "2026-12-31T01:00:07+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "eAkYwhg96mE",
@@ -263,7 +372,8 @@
     "name": "La frontera del infierno",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-12-28T21:00:13+00:00"
+    "published": "2026-12-28T21:00:13+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "Thb2-ZNOaM0",
@@ -271,7 +381,8 @@
     "name": "El precio de la libertad",
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": true,
-    "published": "2026-12-28T01:00:39+00:00"
+    "published": "2026-12-28T01:00:39+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "3hrAT6ZvY9Y",
@@ -279,7 +390,8 @@
     "name": "Diamante Roto en el Home",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": true,
-    "published": "2026-12-27T19:15:04+00:00"
+    "published": "2026-12-27T19:15:04+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "V6mbpaDRCyQ",
@@ -287,7 +399,8 @@
     "name": "El Gemelo del Colt",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": true,
-    "published": "2026-12-27T18:35:19+00:00"
+    "published": "2026-12-27T18:35:19+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "3uAd3_4Rxwg",
@@ -295,7 +408,8 @@
     "name": "Elf-Man",
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": true,
-    "published": "2026-12-27T01:00:31+00:00"
+    "published": "2026-12-27T01:00:31+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "qH2IUHBA588",
@@ -303,7 +417,8 @@
     "name": "Balas en la Bahía de Seattle",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": true,
-    "published": "2026-12-26T19:15:31+00:00"
+    "published": "2026-12-26T19:15:31+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "oAP3YC4iyzo",
@@ -311,7 +426,8 @@
     "name": "Zona Firewall",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": true,
-    "published": "2026-12-26T18:35:13+00:00"
+    "published": "2026-12-26T18:35:13+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "7V36oN5_CxY",
@@ -319,7 +435,8 @@
     "name": "Amor sin condición",
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": true,
-    "published": "2026-12-26T01:00:27+00:00"
+    "published": "2026-12-26T01:00:27+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "myU8iJadeQc",
@@ -327,7 +444,8 @@
     "name": "Bajo Cero",
     "channel": "Cine De Acción Total",
     "latino": true,
-    "published": "2026-12-25T20:00:19+00:00"
+    "published": "2026-12-25T20:00:19+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "Sg7NOb10ZGc",
@@ -335,7 +453,8 @@
     "name": "Sheriff Contra la Sombra",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": true,
-    "published": "2026-12-25T19:15:35+00:00"
+    "published": "2026-12-25T19:15:35+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "sviv3QPNPT4",
@@ -343,7 +462,8 @@
     "name": "Asalto Imposible",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-12-25T19:00:01+00:00"
+    "published": "2026-12-25T19:00:01+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "6qPOruaG6_Q",
@@ -351,7 +471,8 @@
     "name": "Elf-Man",
     "channel": "PelícuLAT",
     "latino": true,
-    "published": "2026-12-24T21:09:06+00:00"
+    "published": "2026-12-24T21:09:06+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "Xk1L7hSrd80",
@@ -359,7 +480,8 @@
     "name": "Esfera Secreta del Polo",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": true,
-    "published": "2026-12-24T18:35:12+00:00"
+    "published": "2026-12-24T18:35:12+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "KqdLLnNyA8Y",
@@ -367,7 +489,8 @@
     "name": "Astronauta: El Último Impulso",
     "channel": "Cine De Acción Total",
     "latino": true,
-    "published": "2026-12-22T19:00:13+00:00"
+    "published": "2026-12-22T19:00:13+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "UQFH62Tmiic",
@@ -375,7 +498,8 @@
     "name": "Códice Óseo Letal",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": true,
-    "published": "2026-12-22T18:35:05+00:00"
+    "published": "2026-12-22T18:35:05+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "8eZ2fxy6LEc",
@@ -383,7 +507,8 @@
     "name": "La Leyenda de Macario Leyva",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-12-21T21:00:16+00:00"
+    "published": "2026-12-21T21:00:16+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "LUMTCgLsicU",
@@ -391,7 +516,8 @@
     "name": "Jugada Cruzada",
     "channel": "Cine De Acción Total",
     "latino": true,
-    "published": "2026-12-20T20:00:22+00:00"
+    "published": "2026-12-20T20:00:22+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "2ANDZ9VFa0g",
@@ -399,7 +525,8 @@
     "name": "Clan de Luto y Venganza",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": true,
-    "published": "2026-12-20T18:35:10+00:00"
+    "published": "2026-12-20T18:35:10+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "tsPzhFIBAVc",
@@ -407,7 +534,8 @@
     "name": "Navidades con encanto",
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": true,
-    "published": "2026-12-20T01:00:03+00:00"
+    "published": "2026-12-20T01:00:03+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "cG9LvEXEbF8",
@@ -415,7 +543,8 @@
     "name": "Countdown",
     "channel": "PelícuLAT",
     "latino": true,
-    "published": "2026-12-19T20:00:00+00:00"
+    "published": "2026-12-19T20:00:00+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "aPKI9PIEft4",
@@ -423,7 +552,8 @@
     "name": "Demonio Bala en Mississippi",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": true,
-    "published": "2026-12-19T19:15:20+00:00"
+    "published": "2026-12-19T19:15:20+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "16xQZ1IEtek",
@@ -431,7 +561,8 @@
     "name": "La Chica de Verano",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-12-19T19:00:21+00:00"
+    "published": "2026-12-19T19:00:21+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "CFQeD-J00NM",
@@ -439,7 +570,8 @@
     "name": "Lunas Salvajes de Lughnasa",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": true,
-    "published": "2026-12-19T18:35:33+00:00"
+    "published": "2026-12-19T18:35:33+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "2AsOW6a2dzQ",
@@ -447,7 +579,8 @@
     "name": "Mi novia secreta",
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": true,
-    "published": "2026-12-19T01:00:15+00:00"
+    "published": "2026-12-19T01:00:15+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "ah0oIekhbZo",
@@ -455,7 +588,8 @@
     "name": "Corgi: un perro real",
     "channel": "Filmelier TV LATAM",
     "latino": true,
-    "published": "2026-12-19T01:00:08+00:00"
+    "published": "2026-12-19T01:00:08+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "SiLqRMinTvA",
@@ -463,7 +597,8 @@
     "name": "Acorralado",
     "channel": "Cine De Acción Total",
     "latino": true,
-    "published": "2026-12-18T20:00:01+00:00"
+    "published": "2026-12-18T20:00:01+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "SxNZUZIlpm4",
@@ -471,7 +606,8 @@
     "name": "Cazar Venganza Llameante",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": true,
-    "published": "2026-12-18T19:15:20+00:00"
+    "published": "2026-12-18T19:15:20+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "HqH2UGLcNKc",
@@ -479,7 +615,8 @@
     "name": "Navidad en Rosemont",
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": true,
-    "published": "2026-12-18T01:00:25+00:00"
+    "published": "2026-12-18T01:00:25+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "i2Do2zRlGjI",
@@ -487,7 +624,8 @@
     "name": "Lazarus Rising",
     "channel": "PelícuLAT",
     "latino": true,
-    "published": "2026-12-17T20:49:00+00:00"
+    "published": "2026-12-17T20:49:00+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "FpgGBDgOh4A",
@@ -495,7 +633,8 @@
     "name": "Norman: El hombre que lo conseguía todo",
     "channel": "Filmelier TV LATAM",
     "latino": true,
-    "published": "2026-12-17T01:00:07+00:00"
+    "published": "2026-12-17T01:00:07+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "g-IE67fnp_0",
@@ -503,7 +642,8 @@
     "name": "Outlaws Don't Get Funerals",
     "channel": "PelícuLAT",
     "latino": true,
-    "published": "2026-12-14T21:55:00+00:00"
+    "published": "2026-12-14T21:55:00+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "q6g-B90R0JQ",
@@ -511,7 +651,8 @@
     "name": "Pedro: La redención",
     "channel": "Filmelier TV LATAM",
     "latino": true,
-    "published": "2026-12-14T01:00:07+00:00"
+    "published": "2026-12-14T01:00:07+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "dSkMnC7qm_M",
@@ -519,7 +660,8 @@
     "name": "Gracias por compartir",
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": true,
-    "published": "2026-12-14T01:00:01+00:00"
+    "published": "2026-12-14T01:00:01+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "lkOY4Pv-moY",
@@ -527,7 +669,8 @@
     "name": "Negociar el Manicomio",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": true,
-    "published": "2026-12-13T19:15:32+00:00"
+    "published": "2026-12-13T19:15:32+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "uQxPj_FiWaI",
@@ -535,7 +678,8 @@
     "name": "El Hombre del Poder",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-12-13T19:00:06+00:00"
+    "published": "2026-12-13T19:00:06+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "UtEYK1-drzE",
@@ -543,7 +687,8 @@
     "name": "Motel Bala Desierto",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": true,
-    "published": "2026-12-13T18:35:11+00:00"
+    "published": "2026-12-13T18:35:11+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "pjlio_P0db8",
@@ -551,7 +696,8 @@
     "name": "Bitácora del Octubre Negro",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": true,
-    "published": "2026-12-13T18:35:01+00:00"
+    "published": "2026-12-13T18:35:01+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "Swj3_b4W_Eg",
@@ -559,7 +705,8 @@
     "name": "Una Estrella por Navidad",
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": true,
-    "published": "2026-12-13T01:00:18+00:00"
+    "published": "2026-12-13T01:00:18+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "XP2RsOKLVno",
@@ -567,7 +714,8 @@
     "name": "Bendecir Balas Gemelas",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": true,
-    "published": "2026-12-12T18:35:26+00:00"
+    "published": "2026-12-12T18:35:26+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "YmqNEI3JGVs",
@@ -575,7 +723,8 @@
     "name": "Playmobil: La película",
     "channel": "Filmelier TV LATAM",
     "latino": true,
-    "published": "2026-12-12T01:00:06+00:00"
+    "published": "2026-12-12T01:00:06+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "Hgf9KnRHC2U",
@@ -583,7 +732,8 @@
     "name": "Venganza sin Perdón",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-12-10T21:00:32+00:00"
+    "published": "2026-12-10T21:00:32+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "9kcqbL-tuEs",
@@ -591,7 +741,8 @@
     "name": "Justicia Violenta",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-12-08T21:52:46+00:00"
+    "published": "2026-12-08T21:52:46+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "rS1waqsAdKE",
@@ -599,7 +750,8 @@
     "name": "Hablando con él",
     "channel": "Filmelier TV LATAM",
     "latino": true,
-    "published": "2026-12-07T01:00:10+00:00"
+    "published": "2026-12-07T01:00:10+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "SZ8XvwWIXGs",
@@ -607,7 +759,8 @@
     "name": "Junglee: Alma Salvaje",
     "channel": "Cine De Acción Total",
     "latino": true,
-    "published": "2026-12-06T20:00:02+00:00"
+    "published": "2026-12-06T20:00:02+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "Ae5YA72rcME",
@@ -615,7 +768,8 @@
     "name": "La Venganza del Muerto",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-12-05T18:00:09+00:00"
+    "published": "2026-12-05T18:00:09+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "ji7CUEZVHaY",
@@ -623,7 +777,8 @@
     "name": "Radioactive",
     "channel": "Filmelier TV LATAM",
     "latino": true,
-    "published": "2026-12-05T01:00:11+00:00"
+    "published": "2026-12-05T01:00:11+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "vycTBFccLEY",
@@ -631,7 +786,8 @@
     "name": "Jesús",
     "channel": "Filmelier TV LATAM",
     "latino": true,
-    "published": "2026-12-03T21:01:25+00:00"
+    "published": "2026-12-03T21:01:25+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "Eea3kCq7rCk",
@@ -639,7 +795,8 @@
     "name": "La Barbie",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-12-03T21:00:28+00:00"
+    "published": "2026-12-03T21:00:28+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "NR-lfNFbkEc",
@@ -647,7 +804,8 @@
     "name": "El Corrido del Heredero",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-12-01T21:00:16+00:00"
+    "published": "2026-12-01T21:00:16+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "iT3cUGT13HQ",
@@ -655,7 +813,8 @@
     "name": "Homies",
     "channel": "Cine De Acción Total",
     "latino": true,
-    "published": "2026-11-29T20:00:25+00:00"
+    "published": "2026-11-29T20:00:25+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "aFTyCxv7H7g",
@@ -663,7 +822,8 @@
     "name": "La Caida del Jefe, El Escape",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-11-28T19:00:06+00:00"
+    "published": "2026-11-28T19:00:06+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "xfjB0tteq98",
@@ -671,7 +831,8 @@
     "name": "Juramento de Sangre",
     "channel": "Cine Mexicano",
     "latino": true,
-    "published": "2026-11-25T21:00:25+00:00"
+    "published": "2026-11-25T21:00:25+00:00",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
   },
   {
     "video": "pmlznNte85M",
@@ -679,7 +840,8 @@
     "name": "El Rostro del Asesino",
     "channel": "Cine De Acción Total",
     "latino": true,
-    "published": "2026-11-24T20:00:09+00:00"
+    "published": "2026-11-24T20:00:09+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "fQ4jyz5l_8o",
@@ -687,7 +849,8 @@
     "name": "El Gringo",
     "channel": "PelícuLAT",
     "latino": true,
-    "published": "2026-11-23T21:02:01+00:00"
+    "published": "2026-11-23T21:02:01+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "85IX_od6yhY",
@@ -695,7 +858,8 @@
     "name": "The Disappearance of Alice Creed",
     "channel": "PelícuLAT",
     "latino": true,
-    "published": "2026-10-17T20:33:52+00:00"
+    "published": "2026-10-17T20:33:52+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "cSRlmAM14Jg",
@@ -703,7 +867,8 @@
     "name": "Las Hijas del Hacendado",
     "channel": "Rugido Films",
     "latino": true,
-    "published": "2026-10-12T12:40:56+00:00"
+    "published": "2026-10-12T12:40:56+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "QMC4qV-OcT0",
@@ -711,7 +876,8 @@
     "name": "The Condemned",
     "channel": "PelícuLAT",
     "latino": true,
-    "published": "2026-10-10T20:12:05+00:00"
+    "published": "2026-10-10T20:12:05+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "anQS7DDEdC4",
@@ -719,7 +885,8 @@
     "name": "La Tumba De Mis Hijos",
     "channel": "Rugido Films",
     "latino": true,
-    "published": "2026-09-12T18:00:06+00:00"
+    "published": "2026-09-12T18:00:06+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "XfQyubtDdfA",
@@ -727,7 +894,8 @@
     "name": "Las Cuerdas Del Destino",
     "channel": "Rugido Films",
     "latino": true,
-    "published": "2026-07-13T12:32:44+00:00"
+    "published": "2026-07-13T12:32:44+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "TDM2Brdzn2I",
@@ -735,7 +903,35 @@
     "name": "La Mujer de Mi Padre",
     "channel": "Rugido Films",
     "latino": true,
-    "published": "2026-07-04T18:00:06+00:00"
+    "published": "2026-07-04T18:00:06+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
+  },
+  {
+    "video": "kxs5PwfOUqk",
+    "title": "Una Nueva Vida | Película Completa en Español Latino | Historia Romántica",
+    "name": "Una Nueva Vida",
+    "channel": "Quiver Distribution Películas",
+    "latino": true,
+    "published": "2026-02-14T21:00:00+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
+  },
+  {
+    "video": "MWbMe4rXts0",
+    "title": "Lo Que Acecha Debajo | Película Completa en Español Latino | Terror & Ciencia Ficción",
+    "name": "Lo Que Acecha Debajo",
+    "channel": "Quiver Distribution Películas",
+    "latino": true,
+    "published": "2026-02-08T21:00:00+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
+  },
+  {
+    "video": "XAq0P2OArzw",
+    "title": "PELEA DE CHICAS | Película Completa en Español Latino",
+    "name": "PELEA DE CHICAS",
+    "channel": "Quiver Distribution Películas",
+    "latino": true,
+    "published": "2026-01-25T20:00:00+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "vmWPJTZIktA",
@@ -743,7 +939,8 @@
     "name": "I Am Mother 2019",
     "channel": "Solo Peliculas Familiares",
     "latino": true,
-    "published": "2024-01-26T02:50:56+00:00"
+    "published": "2024-01-26T02:50:56+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "vg1_rQACrrU",
@@ -751,7 +948,8 @@
     "name": "PERRUESTRADO EN NAVIDAD (2022)",
     "channel": "Cine+ (Películas Completas En Español Latino)",
     "latino": true,
-    "published": "2024-01-21T10:00:40+00:00"
+    "published": "2024-01-21T10:00:40+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "vekJfQb4Pek",
@@ -759,7 +957,8 @@
     "name": "Corre la Carrera 2019",
     "channel": "Solo Peliculas Familiares",
     "latino": true,
-    "published": "2024-01-12T03:00:09+00:00"
+    "published": "2024-01-12T03:00:09+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "Y_NoBOWmdl8",
@@ -767,7 +966,8 @@
     "name": "Noe 2014",
     "channel": "Solo Peliculas Familiares",
     "latino": true,
-    "published": "2024-01-01T13:48:02+00:00"
+    "published": "2024-01-01T13:48:02+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "t_jhpJbU1QQ",
@@ -775,7 +975,8 @@
     "name": "HardFlip",
     "channel": "Solo Peliculas Familiares",
     "latino": true,
-    "published": "2023-12-31T13:42:03+00:00"
+    "published": "2023-12-31T13:42:03+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "9V1Lx79mNjw",
@@ -783,7 +984,8 @@
     "name": "DULCE AMOR DE INVIERNO (2023)",
     "channel": "Cine+ (Películas Completas En Español Latino)",
     "latino": true,
-    "published": "2023-12-20T07:00:07+00:00"
+    "published": "2023-12-20T07:00:07+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "k2oSPzADbvY",
@@ -791,7 +993,8 @@
     "name": "NAVIDAD EN EL AUTOCINE (2022)",
     "channel": "Cine+ (Películas Completas En Español Latino)",
     "latino": true,
-    "published": "2023-12-16T23:00:30+00:00"
+    "published": "2023-12-16T23:00:30+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "8SCb6CTNYmQ",
@@ -799,7 +1002,8 @@
     "name": "AL FIN ES NAVIDAD! (2022)",
     "channel": "Cine+ (Películas Completas En Español Latino)",
     "latino": true,
-    "published": "2023-12-15T04:00:02+00:00"
+    "published": "2023-12-15T04:00:02+00:00",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "OEj4mQqfH2I",
@@ -807,7 +1011,8 @@
     "title": "Escuadrón Siniestro | Película Completa en Español Latino | Acción y Fantasía",
     "channel": "Movie Central - Peliculas Completas En Español",
     "latino": true,
-    "published": ""
+    "published": "",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "JWnKI3rjYoc",
@@ -815,7 +1020,8 @@
     "title": "Carniceros del Bosque | Terror Pelicula Completa Español Latino",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": true,
-    "published": ""
+    "published": "",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "_VOT75bG7Xc",
@@ -823,7 +1029,8 @@
     "title": "Un Sueño de Navidad - Película Completa en Español Latino 2023 HD",
     "channel": "Solo Peliculas Familiares",
     "latino": true,
-    "published": ""
+    "published": "",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "Mrs4FRbPrjg",
@@ -831,7 +1038,8 @@
     "title": "Otra vida - Película completa en español latino - Película de Sci-Fi | Filmelier TV",
     "channel": "Filmelier TV LATAM",
     "latino": true,
-    "published": ""
+    "published": "",
+    "audioBasis": "Latino anunciado en el título del canal. Pista sin verificar."
   },
   {
     "video": "be_hkdFV-vQ",
@@ -839,7 +1047,38 @@
     "title": "Cucú | Película Completa | Drama y Suspenso | Marlon Moreno | @Todo_Cine ​",
     "channel": "TodoCine",
     "latino": true,
-    "published": ""
+    "published": "",
+    "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
+  },
+  {
+    "video": "xwKe7eI646Q",
+    "title": "Maquia: Una Historia De Amor Inmortal | Película Completa | Animación (HD)",
+    "name": "Maquia: Una Historia De Amor Inmortal",
+    "channel": "Cine De Emoción",
+    "latino": false,
+    "published": "2026-11-18T20:00:17+00:00",
+    "year": 2018,
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "name": "Nochebuena",
+    "video": "ZLO7TxlvLzE",
+    "title": "Nochebuena con PATRICK STEWART - Película completa en español - Película de Comedia | Filmelier TV",
+    "channel": "Filmelier TV LATAM",
+    "latino": false,
+    "published": "",
+    "year": 2015,
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "rPOc5Q4ZlHI",
+    "title": "Sunlight Jr. | Película Completa | Drama Con Naomi Watts (HD)",
+    "name": "Sunlight Jr.",
+    "channel": "Cine De Emoción",
+    "latino": false,
+    "published": "2026-12-30T20:00:13+00:00",
+    "year": 2013,
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "wgKmNzNqlXg",
@@ -847,7 +1086,8 @@
     "name": "El escape del siglo",
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
-    "published": "2027-01-01T01:00:07+00:00"
+    "published": "2027-01-01T01:00:07+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "hfluNQeii_s",
@@ -855,7 +1095,8 @@
     "name": "Tiburón Toro",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": false,
-    "published": "2026-12-31T19:15:05+00:00"
+    "published": "2026-12-31T19:15:05+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "k4JE3Qx6qNQ",
@@ -863,7 +1104,8 @@
     "name": "Fuego Vengador",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": false,
-    "published": "2026-12-31T18:35:06+00:00"
+    "published": "2026-12-31T18:35:06+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "vvkju9r-9hw",
@@ -871,7 +1113,8 @@
     "name": "Leprechaun 3: El Duende Maldito",
     "channel": "NetMovies - Películas En Español",
     "latino": false,
-    "published": "2026-12-31T05:09:15+00:00"
+    "published": "2026-12-31T05:09:15+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "DXaoC2dirfk",
@@ -879,7 +1122,8 @@
     "name": "Infidelidad",
     "channel": "NetMovies - Películas En Español",
     "latino": false,
-    "published": "2026-12-31T04:54:29+00:00"
+    "published": "2026-12-31T04:54:29+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "M8_iSWjLoJY",
@@ -887,7 +1131,8 @@
     "name": "Acusada de Brujería en una Época de Miedo y Superstición",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-30T22:00:06+00:00"
+    "published": "2026-12-30T22:00:06+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "DTev_QbSZYE",
@@ -895,7 +1140,8 @@
     "name": "Rayo Mega",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": false,
-    "published": "2026-12-30T19:15:10+00:00"
+    "published": "2026-12-30T19:15:10+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "qPH0jCMAT80",
@@ -903,7 +1149,8 @@
     "name": "Una Vida Hermosa",
     "channel": "NetMovies - Películas En Español",
     "latino": false,
-    "published": "2026-12-30T18:06:57+00:00"
+    "published": "2026-12-30T18:06:57+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "HyuwGY7p1jY",
@@ -911,7 +1158,8 @@
     "name": "Los elegidos",
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
-    "published": "2026-12-30T01:00:09+00:00"
+    "published": "2026-12-30T01:00:09+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Pbb8Bd-th9Q",
@@ -919,7 +1167,8 @@
     "name": "Advertencia de Francotirador",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-12-29T22:00:37+00:00"
+    "published": "2026-12-29T22:00:37+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "ZFrD2BuHHwY",
@@ -927,7 +1176,8 @@
     "name": "Monstruos de la guerra",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": false,
-    "published": "2026-12-29T19:15:21+00:00"
+    "published": "2026-12-29T19:15:21+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "FXyMIHy8gf8",
@@ -935,7 +1185,8 @@
     "name": "Rumbo a la Redención",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": false,
-    "published": "2026-12-29T18:35:30+00:00"
+    "published": "2026-12-29T18:35:30+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "0NeX3K0M3XY",
@@ -943,7 +1194,8 @@
     "name": "Conducta Ilegal",
     "channel": "NetMovies - Películas En Español",
     "latino": false,
-    "published": "2026-12-29T04:56:03+00:00"
+    "published": "2026-12-29T04:56:03+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "s-AEHrsp1ZY",
@@ -951,7 +1203,8 @@
     "name": "Algo Desconocido Ataca un Vuelo de Los Ángeles a Tokio",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-28T22:00:15+00:00"
+    "published": "2026-12-28T22:00:15+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "rMP--0XWfv0",
@@ -959,7 +1212,8 @@
     "name": "Crímenes Oscuros",
     "channel": "NetMovies - Películas En Español",
     "latino": false,
-    "published": "2026-12-28T04:08:27+00:00"
+    "published": "2026-12-28T04:08:27+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Ti4OTp_HiWw",
@@ -967,7 +1221,8 @@
     "name": "Shivaay: El Rescate",
     "channel": "Cine De Acción Total",
     "latino": false,
-    "published": "2026-12-27T20:00:20+00:00"
+    "published": "2026-12-27T20:00:20+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "tZUJOBJAfoE",
@@ -975,7 +1230,8 @@
     "name": "Guerra sin fin",
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
-    "published": "2026-12-27T01:00:08+00:00"
+    "published": "2026-12-27T01:00:08+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Jccg5Dbax5U",
@@ -983,7 +1239,8 @@
     "name": "El Último Viaje",
     "channel": "NetMovies - Películas En Español",
     "latino": false,
-    "published": "2026-12-26T23:00:33+00:00"
+    "published": "2026-12-26T23:00:33+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "g1th9yCXyz0",
@@ -991,7 +1248,8 @@
     "name": "Una Detective Sobrenatural Destapa una Conspiración",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-26T22:00:38+00:00"
+    "published": "2026-12-26T22:00:38+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "88ott1sH8Go",
@@ -999,7 +1257,8 @@
     "name": "Ataque de Tiburón de 6 Cabezas",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-12-26T22:00:04+00:00"
+    "published": "2026-12-26T22:00:04+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "GPorefLE1RU",
@@ -1007,7 +1266,8 @@
     "name": "Tiempo de Esperanza",
     "channel": "NetMovies - Películas En Español",
     "latino": false,
-    "published": "2026-12-26T21:00:29+00:00"
+    "published": "2026-12-26T21:00:29+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Syw00JRNLK4",
@@ -1015,7 +1275,8 @@
     "name": "Amanecer Negro",
     "channel": "NetMovies - Películas En Español",
     "latino": false,
-    "published": "2026-12-26T16:25:24+00:00"
+    "published": "2026-12-26T16:25:24+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "NnrIABZ9mrY",
@@ -1023,7 +1284,8 @@
     "name": "Perdió Todo y Se Mudó de País… Allí Descubrió un Don Increíble",
     "channel": "Movie Central - Peliculas Completas En Español",
     "latino": false,
-    "published": "2026-12-25T23:00:39+00:00"
+    "published": "2026-12-25T23:00:39+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "UpBj05o5m_8",
@@ -1031,7 +1293,8 @@
     "name": "LA VIUDA DEL RANCHO",
     "channel": "Rugido Films",
     "latino": false,
-    "published": "2026-12-25T18:00:07+00:00"
+    "published": "2026-12-25T18:00:07+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "LGGKxYKgg5E",
@@ -1039,7 +1302,8 @@
     "name": "Sospecha mortal",
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
-    "published": "2026-12-25T01:00:08+00:00"
+    "published": "2026-12-25T01:00:08+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "bhaJdIw80nM",
@@ -1047,7 +1311,8 @@
     "name": "Oculto",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": false,
-    "published": "2026-12-24T19:15:15+00:00"
+    "published": "2026-12-24T19:15:15+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "UJ5-iUP2k8o",
@@ -1055,7 +1320,8 @@
     "name": "Niños del Maíz II: El Sacrificio Final",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-23T22:00:05+00:00"
+    "published": "2026-12-23T22:00:05+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "gxYXyfa7uFA",
@@ -1063,7 +1329,8 @@
     "name": "Carrera de la Muerte",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-12-22T22:00:17+00:00"
+    "published": "2026-12-22T22:00:17+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "mt_SDExzbtY",
@@ -1071,7 +1338,8 @@
     "name": "Club de Caballeros",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": false,
-    "published": "2026-12-22T19:15:37+00:00"
+    "published": "2026-12-22T19:15:37+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "wXg5PSyxj7c",
@@ -1079,7 +1347,8 @@
     "name": "Frente a Excavadoras y Mercenarios, Solo Queda la Selva",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-12-22T14:00:07+00:00"
+    "published": "2026-12-22T14:00:07+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "vS9Ecy0B40I",
@@ -1087,7 +1356,8 @@
     "name": "Un Apagón Desata una Presencia Siniestra en un Hospital",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-21T22:00:37+00:00"
+    "published": "2026-12-21T22:00:37+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "GL1dQL76LOE",
@@ -1095,7 +1365,8 @@
     "name": "Un soltero con mucha cuerda",
     "channel": "Cine Emoción - Películas Completas en Español ",
     "latino": false,
-    "published": "2026-12-21T01:00:31+00:00"
+    "published": "2026-12-21T01:00:31+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Tx7mSBtbMfQ",
@@ -1103,7 +1374,8 @@
     "name": "Shoshana",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-12-21T00:00:14+00:00"
+    "published": "2026-12-21T00:00:14+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Vk2YdQOPH5s",
@@ -1111,7 +1383,8 @@
     "name": "Lo Más Sencillo es Complicarlo Todo",
     "channel": "TodoCine",
     "latino": false,
-    "published": "2026-12-20T22:00:18+00:00"
+    "published": "2026-12-20T22:00:18+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "OaBlg2hKmpI",
@@ -1119,7 +1392,8 @@
     "name": "Desastre Aéreo",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": false,
-    "published": "2026-12-20T19:15:29+00:00"
+    "published": "2026-12-20T19:15:29+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "kPO2qVzk4gA",
@@ -1127,7 +1401,8 @@
     "name": "Un Niño Encuentra 5 Cachorros y Vive una Navidad Mágica",
     "channel": "Movie Central - Peliculas Completas En Español",
     "latino": false,
-    "published": "2026-12-19T23:00:32+00:00"
+    "published": "2026-12-19T23:00:32+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "hKmP-TOaig8",
@@ -1135,7 +1410,8 @@
     "name": "Segunda Oportunidad para la Navidad",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-12-19T22:00:13+00:00"
+    "published": "2026-12-19T22:00:13+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "W0lZo7yqJKI",
@@ -1143,7 +1419,8 @@
     "name": "Los perros de la Navidad",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-12-19T22:00:08+00:00"
+    "published": "2026-12-19T22:00:08+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "qEsky8Pqp8o",
@@ -1151,7 +1428,17 @@
     "name": "Atrapadas en una Bóveda con Algo que No es Humano",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-19T22:00:00+00:00"
+    "published": "2026-12-19T22:00:00+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "4WO4JSfweEQ",
+    "title": "Una Navidad Perfecta | Película Completa | Comedia Navideña (HD)",
+    "name": "Una Navidad Perfecta",
+    "channel": "Cine De Emoción",
+    "latino": false,
+    "published": "2026-12-19T20:00:04+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "8vkOMCMXga0",
@@ -1159,7 +1446,8 @@
     "name": "El Perro Malagradecido",
     "channel": "TodoCine",
     "latino": false,
-    "published": "2026-12-18T22:00:21+00:00"
+    "published": "2026-12-18T22:00:21+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Lg6lG1PEPN0",
@@ -1167,7 +1455,8 @@
     "name": "La espía roja",
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
-    "published": "2026-12-18T01:00:10+00:00"
+    "published": "2026-12-18T01:00:10+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "AIewRo1g7oQ",
@@ -1175,7 +1464,8 @@
     "name": "Nadie Quería Adoptar a Este Perro Hasta Que Llegó un Veterano",
     "channel": "Movie Central - Peliculas Completas En Español",
     "latino": false,
-    "published": "2026-12-17T23:00:31+00:00"
+    "published": "2026-12-17T23:00:31+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "DQ88F9trk0s",
@@ -1183,7 +1473,8 @@
     "name": "Hecho en Chinatown",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": false,
-    "published": "2026-12-17T19:15:26+00:00"
+    "published": "2026-12-17T19:15:26+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Gpja7QoEtQg",
@@ -1191,7 +1482,8 @@
     "name": "Sombras de Luz",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": false,
-    "published": "2026-12-17T18:35:34+00:00"
+    "published": "2026-12-17T18:35:34+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "H0rq2hnKpiE",
@@ -1199,7 +1491,8 @@
     "name": "Entra en la Mente de los Poseídos para Expulsar al Demonio",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-16T22:00:16+00:00"
+    "published": "2026-12-16T22:00:16+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "6YL6Sp4Ml0k",
@@ -1207,7 +1500,8 @@
     "name": "Ondas de choque",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": false,
-    "published": "2026-12-16T19:15:09+00:00"
+    "published": "2026-12-16T19:15:09+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "-AKmKPrGLek",
@@ -1215,7 +1509,8 @@
     "name": "La batalla de Haarlem",
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
-    "published": "2026-12-16T14:37:39+00:00"
+    "published": "2026-12-16T14:37:39+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "0jAqbROZFBA",
@@ -1223,7 +1518,8 @@
     "name": "Caza salvaje",
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
-    "published": "2026-12-16T01:00:08+00:00"
+    "published": "2026-12-16T01:00:08+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "OxVk_f4AsNE",
@@ -1231,7 +1527,8 @@
     "name": "Mandíbulas congeladas",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-12-15T22:00:21+00:00"
+    "published": "2026-12-15T22:00:21+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "nEtBaaUgWwg",
@@ -1239,7 +1536,8 @@
     "name": "Red Sky",
     "channel": "Cine De Acción Total",
     "latino": false,
-    "published": "2026-12-15T20:00:28+00:00"
+    "published": "2026-12-15T20:00:28+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "NtaL8CouELw",
@@ -1247,7 +1545,8 @@
     "name": "Depredador Alienígena",
     "channel": "V Español - Peliculas Completas En Español Latino",
     "latino": false,
-    "published": "2026-12-15T19:15:36+00:00"
+    "published": "2026-12-15T19:15:36+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "GJDFHKRb0x0",
@@ -1255,7 +1554,8 @@
     "name": "Sombras de Sangre",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": false,
-    "published": "2026-12-15T18:35:16+00:00"
+    "published": "2026-12-15T18:35:16+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "m9RvjlABFbU",
@@ -1263,7 +1563,8 @@
     "name": "Ecos mortales",
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
-    "published": "2026-12-13T01:00:10+00:00"
+    "published": "2026-12-13T01:00:10+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "8k_E-3WPchE",
@@ -1271,7 +1572,8 @@
     "name": "La Maldición de Thomas",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-12-12T22:00:22+00:00"
+    "published": "2026-12-12T22:00:22+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Q5JfbblMsWQ",
@@ -1279,7 +1581,17 @@
     "name": "Jugaron un Ritual a Medianoche… y Despertaron a una Entidad",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-12T22:00:17+00:00"
+    "published": "2026-12-12T22:00:17+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "gZlD2r5WdYY",
+    "title": "Navidad Con Sabor A Chocolate | Película Completa | Romance Navideño (HD)",
+    "name": "Navidad Con Sabor A Chocolate",
+    "channel": "Cine De Emoción",
+    "latino": false,
+    "published": "2026-12-12T20:00:36+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "okkaIoGNqck",
@@ -1287,7 +1599,8 @@
     "name": "El exorcismo",
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
-    "published": "2026-12-11T01:00:10+00:00"
+    "published": "2026-12-11T01:00:10+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "xrAJv1emPU4",
@@ -1295,7 +1608,8 @@
     "name": "Sombras de la Paz",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": false,
-    "published": "2026-12-10T18:35:37+00:00"
+    "published": "2026-12-10T18:35:37+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "P7Rs_Pg_1B8",
@@ -1303,7 +1617,8 @@
     "name": "Algo Invade su Casa Cada Noche… y No es de Este Mundo",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-09T22:00:13+00:00"
+    "published": "2026-12-09T22:00:13+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "-QOCFYC8yF4",
@@ -1311,7 +1626,8 @@
     "name": "Luna de Meteoritos",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-12-08T22:00:33+00:00"
+    "published": "2026-12-08T22:00:33+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "KTN7ozaUJfc",
@@ -1319,7 +1635,8 @@
     "name": "Pesadilla Estelar",
     "channel": "RPLAY - Películas Completas En Español",
     "latino": false,
-    "published": "2026-12-08T18:35:22+00:00"
+    "published": "2026-12-08T18:35:22+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "wCQGhvgkCH0",
@@ -1327,7 +1644,8 @@
     "name": "Se Infiltró en una Comunidad de Vampiros Reales",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-07T22:00:39+00:00"
+    "published": "2026-12-07T22:00:39+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Jq79-2OFAAw",
@@ -1335,7 +1653,8 @@
     "name": "Ahora: Efecto flashback, con Dylan O'Brien y Maika Monroe",
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
-    "published": "2026-12-07T19:10:57+00:00"
+    "published": "2026-12-07T19:10:57+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "J4DZBnVMysU",
@@ -1343,7 +1662,8 @@
     "name": "Traicionado, Cegado y Renacido por los Dioses",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-12-07T14:00:14+00:00"
+    "published": "2026-12-07T14:00:14+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "oEQJcVI7ZYo",
@@ -1351,7 +1671,8 @@
     "name": "El Duranguense",
     "channel": "TodoCine",
     "latino": false,
-    "published": "2026-12-06T22:00:26+00:00"
+    "published": "2026-12-06T22:00:26+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "et-pR_4ABZ8",
@@ -1359,7 +1680,8 @@
     "name": "Vigilante diaries",
     "channel": "Adrenalina Pura TV Latam",
     "latino": false,
-    "published": "2026-12-06T01:00:07+00:00"
+    "published": "2026-12-06T01:00:07+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "fQpUTXzhOwk",
@@ -1367,7 +1689,8 @@
     "name": "La Clave de la Navidad",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-12-05T22:00:41+00:00"
+    "published": "2026-12-05T22:00:41+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "hT6h8r5L9Es",
@@ -1375,7 +1698,8 @@
     "name": "En Nochebuena",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-12-05T22:00:23+00:00"
+    "published": "2026-12-05T22:00:23+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "H5lvhTM9quc",
@@ -1383,7 +1707,17 @@
     "name": "Una Empresa de Biotecnología Esconde un Secreto Diabólico",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-05T22:00:09+00:00"
+    "published": "2026-12-05T22:00:09+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "UZ8iDPROD9A",
+    "title": "La Navidad De Jonathan | Película Completa | Drama Navideño (HD)",
+    "name": "La Navidad De Jonathan",
+    "channel": "Cine De Emoción",
+    "latino": false,
+    "published": "2026-12-05T20:00:07+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "YStUANT6czc",
@@ -1391,7 +1725,8 @@
     "name": "Sicario, Ejecución de Mando",
     "channel": "TodoCine",
     "latino": false,
-    "published": "2026-12-04T22:00:00+00:00"
+    "published": "2026-12-04T22:00:00+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "uk-wmNSYMSs",
@@ -1399,7 +1734,8 @@
     "name": "Sharknado",
     "channel": "Cine De Acción Total",
     "latino": false,
-    "published": "2026-12-04T20:00:03+00:00"
+    "published": "2026-12-04T20:00:03+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "H1UvVO5NpME",
@@ -1407,7 +1743,8 @@
     "name": "Solo contra Roma",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-12-04T19:15:13+00:00"
+    "published": "2026-12-04T19:15:13+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "coNDMx615rE",
@@ -1415,7 +1752,17 @@
     "name": "Una Adolescente Fantasma Atrapada en su Propia Casa",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-12-02T22:00:16+00:00"
+    "published": "2026-12-02T22:00:16+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "bZ2YcXteQw0",
+    "title": "Salomón | Película Completa | Drama Bíblico E Histórico (HD)",
+    "name": "Salomón",
+    "channel": "Cine De Emoción",
+    "latino": false,
+    "published": "2026-12-02T20:00:05+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "DdcnCsBMh4M",
@@ -1423,7 +1770,8 @@
     "name": "Accidente de Ovni",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-12-01T22:00:07+00:00"
+    "published": "2026-12-01T22:00:07+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "q6AHQGkiJmU",
@@ -1431,7 +1779,8 @@
     "name": "Los Siete Guerreros",
     "channel": "Cine De Acción Total",
     "latino": false,
-    "published": "2026-12-01T20:00:25+00:00"
+    "published": "2026-12-01T20:00:25+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "91szfdvUPuQ",
@@ -1439,7 +1788,8 @@
     "name": "El Regreso del Gato",
     "channel": "TodoCine",
     "latino": false,
-    "published": "2026-11-30T22:00:37+00:00"
+    "published": "2026-11-30T22:00:37+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "_oGVIyKvHOs",
@@ -1447,7 +1797,8 @@
     "name": "Como Complacer a una Mujer",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-11-30T22:00:33+00:00"
+    "published": "2026-11-30T22:00:33+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "X0c_UXCScvA",
@@ -1455,7 +1806,8 @@
     "name": "Adoptaron a un Niño Cuyas Pesadillas Cobran Vida",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-11-30T22:00:02+00:00"
+    "published": "2026-11-30T22:00:02+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "ufnPRXgNbDc",
@@ -1463,7 +1815,8 @@
     "name": "Amando a Ibiza",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-11-29T22:00:12+00:00"
+    "published": "2026-11-29T22:00:12+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "L-s-JuMqWNk",
@@ -1471,7 +1824,8 @@
     "name": "Atrapada en la Casa de su Familia… y No Está Sola",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-11-28T22:00:33+00:00"
+    "published": "2026-11-28T22:00:33+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "NaoBDNk3ZSA",
@@ -1479,7 +1833,8 @@
     "name": "Verano en el Rancho",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-11-28T22:00:33+00:00"
+    "published": "2026-11-28T22:00:33+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "DhodcbsvPlI",
@@ -1487,7 +1842,8 @@
     "name": "Escape Plan",
     "channel": "PelícuLAT",
     "latino": false,
-    "published": "2026-11-28T19:00:19+00:00"
+    "published": "2026-11-28T19:00:19+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "bLQdEtptuKI",
@@ -1495,7 +1851,8 @@
     "name": "Casada con un Delincuente",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-11-27T22:00:23+00:00"
+    "published": "2026-11-27T22:00:23+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "JMCv7OJgGOg",
@@ -1503,7 +1860,8 @@
     "name": "El Gato de la Sierra",
     "channel": "TodoCine",
     "latino": false,
-    "published": "2026-11-27T22:00:16+00:00"
+    "published": "2026-11-27T22:00:16+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "YroEkIIhEcM",
@@ -1511,7 +1869,8 @@
     "name": "Revolt",
     "channel": "Cine De Acción Total",
     "latino": false,
-    "published": "2026-11-27T20:00:36+00:00"
+    "published": "2026-11-27T20:00:36+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "c0vzB1JU-dk",
@@ -1519,7 +1878,8 @@
     "name": "En la Melé",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-11-26T22:00:06+00:00"
+    "published": "2026-11-26T22:00:06+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "lJc5gJ5n4Uo",
@@ -1527,7 +1887,8 @@
     "name": "Quedaron Atrapados en una Aerosilla en Plena Tormenta",
     "channel": "Central de Peliculas - TERROR & HORROR",
     "latino": false,
-    "published": "2026-11-25T22:00:08+00:00"
+    "published": "2026-11-25T22:00:08+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "l3cwq856xV8",
@@ -1535,7 +1896,8 @@
     "name": "ASTACADA",
     "channel": "Boxoffice | Películas Completas en Espanol  ",
     "latino": false,
-    "published": "2026-11-25T22:00:05+00:00"
+    "published": "2026-11-25T22:00:05+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "fPfZaVuAin8",
@@ -1543,7 +1905,17 @@
     "name": "Luz y Sombra",
     "channel": "TodoCine",
     "latino": false,
-    "published": "2026-11-22T16:00:35+00:00"
+    "published": "2026-11-22T16:00:35+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "M2Tx32C8xT8",
+    "title": "El Heredero Consentido | Película Completa | Comedia Turca (HD)",
+    "name": "El Heredero Consentido",
+    "channel": "Cine De Emoción",
+    "latino": false,
+    "published": "2026-11-21T20:00:10+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "KDEliw-9HtM",
@@ -1551,7 +1923,17 @@
     "name": "Interrogation",
     "channel": "PelícuLAT",
     "latino": false,
-    "published": "2026-11-20T21:36:11+00:00"
+    "published": "2026-11-20T21:36:11+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "8UyhaYxFlEw",
+    "title": "Orgullo Sobre Hielo | Película Completa | Drama Deportivo (HD)",
+    "name": "Orgullo Sobre Hielo",
+    "channel": "Quiver Distribution Películas",
+    "latino": false,
+    "published": "2026-11-20T19:45:11+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "X_2Ltlr01GA",
@@ -1559,7 +1941,8 @@
     "name": "East L.A. King",
     "channel": "TodoCine",
     "latino": false,
-    "published": "2026-11-20T16:00:07+00:00"
+    "published": "2026-11-20T16:00:07+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "8eXKJ9vCQjM",
@@ -1567,7 +1950,8 @@
     "name": "Amar a Morir",
     "channel": "TodoCine",
     "latino": false,
-    "published": "2026-11-15T22:00:05+00:00"
+    "published": "2026-11-15T22:00:05+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "FjoV1gCUP5I",
@@ -1575,7 +1959,8 @@
     "name": "Mataron a su FAMILIA y volvio por VENGANZA",
     "channel": "Rugido Films",
     "latino": false,
-    "published": "2026-11-15T03:00:08+00:00"
+    "published": "2026-11-15T03:00:08+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Xnugg_kiCdo",
@@ -1583,7 +1968,18 @@
     "name": "Película Completa HD: WOLF TOWN | Atrapados por Lobos Feroces en un Pueblo Fantasma",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-11-15T00:00:17+00:00"
+    "published": "2026-11-15T00:00:17+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "96tgd33_cGU",
+    "title": "⚠️ ¡ACOSO SIN LÍMITES! John Travolta pierde el control por su ídolo | Película Completa ⚠️",
+    "name": "El fanático",
+    "channel": "Quiver Distribution Películas",
+    "latino": false,
+    "published": "2026-11-14T20:00:33+00:00",
+    "audioBasis": "Español sin variante regional confirmada.",
+    "year": 2019
   },
   {
     "video": "9fyFkcHpu-c",
@@ -1591,7 +1987,8 @@
     "name": "El Regreso de la Suburban Dorada",
     "channel": "TodoCine",
     "latino": false,
-    "published": "2026-11-13T22:00:05+00:00"
+    "published": "2026-11-13T22:00:05+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "T00_a0kP7ko",
@@ -1599,7 +1996,8 @@
     "name": "Sentenciados",
     "channel": "TodoCine",
     "latino": false,
-    "published": "2026-11-08T22:00:13+00:00"
+    "published": "2026-11-08T22:00:13+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "i-y5Vtr1koE",
@@ -1607,7 +2005,8 @@
     "name": "Los duendes de Papá Noel",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-11-07T22:00:18+00:00"
+    "published": "2026-11-07T22:00:18+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "pNBGEctjVQ8",
@@ -1615,7 +2014,8 @@
     "name": "Tormentageddon: Apocalipsis infernal",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-10-31T00:00:09+00:00"
+    "published": "2026-10-31T00:00:09+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "9kP6hlgn_3I",
@@ -1623,7 +2023,8 @@
     "name": "El Pequeño Campeón",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-10-24T21:00:11+00:00"
+    "published": "2026-10-24T21:00:11+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "3i0rJ6JR7KQ",
@@ -1631,7 +2032,8 @@
     "name": "Hydra (2009)",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-10-21T01:00:15+00:00"
+    "published": "2026-10-21T01:00:15+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "vw-SREH3lHo",
@@ -1639,7 +2041,8 @@
     "name": "The Gunman",
     "channel": "PelícuLAT",
     "latino": false,
-    "published": "2026-10-18T20:03:52+00:00"
+    "published": "2026-10-18T20:03:52+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "_3m825QF8zg",
@@ -1647,7 +2050,8 @@
     "name": "Salto al Peligro: Juicio de Fuego",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-10-16T22:45:02+00:00"
+    "published": "2026-10-16T22:45:02+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "afwuNoi6xpI",
@@ -1655,7 +2059,8 @@
     "name": "No desearas a la Mujer de tu Padre",
     "channel": "Rugido Films",
     "latino": false,
-    "published": "2026-10-13T17:03:42+00:00"
+    "published": "2026-10-13T17:03:42+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "6HTDtbLvqos",
@@ -1663,7 +2068,8 @@
     "name": "Nelly Rapp: La Agente Monstruo",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-10-10T21:00:16+00:00"
+    "published": "2026-10-10T21:00:16+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "LiTG9sRgLQA",
@@ -1671,7 +2077,8 @@
     "name": "Un conflicto de locura: The Desired War",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-10-09T23:00:28+00:00"
+    "published": "2026-10-09T23:00:28+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "G0EalJLvHaw",
@@ -1679,7 +2086,8 @@
     "name": "EL COMEHUESOS",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-10-03T00:00:15+00:00"
+    "published": "2026-10-03T00:00:15+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "OFtnlkODjnQ",
@@ -1687,7 +2095,8 @@
     "name": "Película Completa: El Robo Más Grande del Oeste | Western Clásico HD con George Hilton",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-10-02T13:26:13+00:00"
+    "published": "2026-10-02T13:26:13+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "LrrPOzcKJW8",
@@ -1695,7 +2104,8 @@
     "name": "El Espectáculo debe Continuar",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-09-26T21:00:48+00:00"
+    "published": "2026-09-26T21:00:48+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "Fmy5krFQSqw",
@@ -1703,7 +2113,8 @@
     "name": "Solo contra Roma",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-09-18T23:00:31+00:00"
+    "published": "2026-09-18T23:00:31+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "AP28XTHNKXo",
@@ -1711,7 +2122,8 @@
     "name": "Un Profesor con una Misión",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-09-12T21:00:31+00:00"
+    "published": "2026-09-12T21:00:31+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "SC6up6Vf2-M",
@@ -1719,7 +2131,8 @@
     "name": "Una Familia recién Descubierta",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-08-29T21:00:24+00:00"
+    "published": "2026-08-29T21:00:24+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "wViHZB8FD80",
@@ -1727,7 +2140,8 @@
     "name": "Guardian",
     "channel": "ACCIÓN - Películas en español",
     "latino": false,
-    "published": "2026-08-22T01:00:04+00:00"
+    "published": "2026-08-22T01:00:04+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "ALHX0bG6cZo",
@@ -1735,7 +2149,8 @@
     "name": "A Aventura de Zach",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-08-15T21:00:29+00:00"
+    "published": "2026-08-15T21:00:29+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "JwkwHmkyQfg",
@@ -1743,7 +2158,8 @@
     "name": "Hermanos Hasta La muerte ¿Podra Separarlos una Mujer?",
     "channel": "Rugido Films",
     "latino": false,
-    "published": "2026-08-15T18:00:21+00:00"
+    "published": "2026-08-15T18:00:21+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "gKmpLr5U2C8",
@@ -1751,7 +2167,8 @@
     "name": "Los tres cuernos de chivo",
     "channel": "Rugido Films",
     "latino": false,
-    "published": "2026-08-13T16:18:39+00:00"
+    "published": "2026-08-13T16:18:39+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "dsNcD3glYcc",
@@ -1759,7 +2176,8 @@
     "name": "Una Criatura Amistosa",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-08-01T21:00:34+00:00"
+    "published": "2026-08-01T21:00:34+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "_WxVYf3JsKk",
@@ -1767,7 +2185,8 @@
     "name": "EL CHACAL",
     "channel": "Rugido Films",
     "latino": false,
-    "published": "2026-07-28T01:00:06+00:00"
+    "published": "2026-07-28T01:00:06+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "6iBf10wzFms",
@@ -1775,7 +2194,8 @@
     "name": "La Muerte Del Patron",
     "channel": "Rugido Films",
     "latino": false,
-    "published": "2026-07-20T11:45:58+00:00"
+    "published": "2026-07-20T11:45:58+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "-03mBwA0uF8",
@@ -1783,7 +2203,8 @@
     "name": "El Tesoro de la Familia Pirata",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-07-18T21:00:03+00:00"
+    "published": "2026-07-18T21:00:03+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "7FT-ADqd2aM",
@@ -1791,7 +2212,8 @@
     "name": "El Gigante del Agua",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-07-04T21:00:09+00:00"
+    "published": "2026-07-04T21:00:09+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "nY0GfFcxdjM",
@@ -1799,7 +2221,8 @@
     "name": "¡ Corre, Tiger, Corre !",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-06-27T21:00:09+00:00"
+    "published": "2026-06-27T21:00:09+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "v9vOCC7moxM",
@@ -1807,7 +2230,8 @@
     "name": "El Nacimiento de un Guerrero",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-06-13T12:00:33+00:00"
+    "published": "2026-06-13T12:00:33+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
   },
   {
     "video": "P46vz1mMLZQ",
@@ -1815,6 +2239,17 @@
     "name": "Una Tarde Divertida",
     "channel": "Boxoffice ☆ Familia | Películas Completas",
     "latino": false,
-    "published": "2026-05-30T21:00:00+00:00"
+    "published": "2026-05-30T21:00:00+00:00",
+    "audioBasis": "Español sin variante regional confirmada."
+  },
+  {
+    "video": "_fOYtmgMw7o",
+    "title": "EL JUICIO DEL PERRO | Comedia Dramática - Película en Español",
+    "name": "EL JUICIO DEL PERRO",
+    "channel": "Quiver Distribution Películas",
+    "latino": false,
+    "published": "2026-05-26T14:00:19+00:00",
+    "audioBasis": "Español sin variante regional confirmada.",
+    "year": 2024
   }
 ]
