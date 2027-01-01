@@ -25,6 +25,8 @@ YEARS={'TiPbWrTWX28':2022,'i26CpF7Cxek':2021,'ziNRJJf9Shk':2023,
 YEARS.update({'xBX44Gx5-qg':2023,'ePE6DdMK5ek':2022,'ipLAWd0cmO8':2022,
               'yitVEn3ohus':2020,'04T9upDkAmA':2022})
 
+# El reproductor integrado rechazó estas versiones en Android.
+EXCLUDED=['2mIbdsS4zhc']
 def get(url):
     with urlopen(url,timeout=12) as r:
         b=r.read(1500001)
@@ -39,6 +41,7 @@ def entries(ch):
         vid=e.findtext('{*}videoId','')
         title=e.findtext('{*}title','')
         if e.findtext('{*}channelId')!=ch or not re.fullmatch('[a-zA-Z0-9_-]{11}',vid):continue
+        if vid in EXCLUDED:continue
         norm=normalize(title)
         if re.search(r'\b(trailer|teaser|shorts?|escena|parte|episodio|capitulo|t\d+|documental|resumen|serie|castellano|subtitulad\w*|clip|avance|concierto|temporada)\b',norm):continue
         if re.search(r'\b(en vivo|24 horas|directo|maraton|spot|teaser|escenas|avance|short|series)\b',norm):continue
@@ -73,7 +76,7 @@ def check(x):
 if __name__=='__main__':
     p=Path('canales.json')
     old=json.loads(p.read_bytes()) if p.exists() else []
-    known={x['video']:x for x in old}
+    known={x['video']:x for x in old if x['video'] not in EXCLUDED}
     with cf.ThreadPoolExecutor(4) as pool:
         jobs=[pool.submit(entries,ch) for ch in CHANNELS]
         candidates={}
