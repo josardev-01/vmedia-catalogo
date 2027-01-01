@@ -1,6 +1,6 @@
 {
   "name": "Vmedia Cine",
-  "version": 1798764580,
+  "version": 1798792470,
   "items": [
     {
       "id": "pt_a3f5928b-ef6b-4632-a005-7a3de308ada8",
@@ -1221,9 +1221,43 @@
       "provider": "cinear_publico",
       "meta": "Argentina · 1987 · 83 min",
       "credit": "Internet Archive · https://archive.org/details/peliculas-argentinas_202508"
+    },
+    {
+      "id": "cl_69385c94e25c7744f4bb13a9",
+      "name": "Ya no basta con rezar",
+      "year": 1972,
+      "country": "CL",
+      "genre": "Ficción",
+      "group": "Películas",
+      "provider": "cinetecacl",
+      "lang": "Latino",
+      "quality": "720p",
+      "duration": 4661,
+      "url": "https://mdstrm.com/video/69385c94e25c7744f4bb13a9.m3u8",
+      "credit": "Cineteca Nacional de Chile · https://cinetecanacional.gob.cl/pelicula/ya-no-basta-con-rezar/",
+      "description": "Aldo Francia · Español · Ambientado en la ciudad de Valparaíso, este film aborda las relaciones entre la fe cristiana y la creencia en la liberación social. La película retrata el proceso interno de un …",
+      "meta": "Chile · 1972 · 77 min",
+      "poster": "https://cinetecanacional.gob.cl/wp-content/uploads/2020/04/ya-no-basta-con-rezar.jpg"
+    },
+    {
+      "id": "cl_692f0a9d23e9696ba431952c",
+      "name": "La tierra prometida",
+      "year": 1972,
+      "country": "CL",
+      "genre": "Ficción",
+      "group": "Películas",
+      "provider": "cinetecacl",
+      "lang": "Latino",
+      "quality": "1080p",
+      "duration": 7503,
+      "url": "https://mdstrm.com/video/692f0a9d23e9696ba431952c.m3u8",
+      "credit": "Cineteca Nacional de Chile · https://cinetecanacional.gob.cl/pelicula/la-tierra-prometida/",
+      "description": "Miguel Littin · Español · Basada en acontecimientos reales ocurridos en Chile en las primeras décadas del siglo XX, mezclando recursos del documental y la ficción, relata las luchas campesinas, sus mitos y leyendas y …",
+      "meta": "Chile · 1972 · 125 min",
+      "poster": "https://cinetecanacional.gob.cl/wp-content/uploads/2020/04/la-tierra-prometida.jpg"
     }
   ],
-  "updated": 1798764580,
-  "revision": 1,
+  "updated": 1798792470,
+  "revision": 2,
   "release": "6.7"
 }
