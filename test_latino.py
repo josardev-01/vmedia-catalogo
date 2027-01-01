@@ -15,6 +15,23 @@ class Cine(unittest.TestCase):
                 self.assertGreaterEqual(x['duration'],3600)
                 self.assertEqual(x['lang'],'Latino')
 
+    def test_recientes(self):
+        import recientes
+        approved=list(recientes.approved())
+        self.assertGreater(len(approved),10)
+        validate({'items':approved})
+        for film in approved:
+            self.assertGreaterEqual(film['year'],2019)
+            self.assertGreaterEqual(film['duration'],3600)
+            self.assertGreaterEqual(int(film['quality'][:-1]),720)
+        with self.assertRaises(ValueError):
+            validate({'items':[dict(approved[0],quality='480p')]})
+        with self.assertRaises(ValueError):
+            recientes.media_url('carpeta','../privado.mp4')
+        with patch('recientes.get',return_value='{"metadata":{"access-restricted-item":"true"}}'):
+            with self.assertRaises(ValueError):
+                recientes.verify('carpeta')
+
     def test_sin_tokens(self):
         d=json.loads(path.read_bytes())
         for url in ('https://mdstrm.com/video/test.m3u8?token=x','https://archive.org/download/no.mp4','https://otro.test/v.mp4'):

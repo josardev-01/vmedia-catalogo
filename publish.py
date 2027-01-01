@@ -5,6 +5,7 @@ from urllib.parse import urlsplit
 
 import cinema
 import latino
+import recientes
 import re
 
 path = Path(__file__).with_name('movies.json')
@@ -12,6 +13,7 @@ fields = set('id name year genre group country lang quality duration url poster 
 
 def validate(data):
     ids = set()
+    registered={x['url']:x for x in recientes.approved()}
     for row in data['items']:
         if set(row) - fields or row['group'] != 'Películas' or not row['name'].strip():
             raise ValueError('Ficha incompatible')
@@ -24,6 +26,10 @@ def validate(data):
                 if (url != 'https://mdstrm.com'+p.path or not re.fullmatch('/video/[0-9a-f]{24}[.]m3u8',p.path)
                     or row.get('country')!='CL' or row.get('provider')!='cinetecacl'):
                     raise ValueError('Video chileno no reconocido')
+                continue
+            if p.netloc == 'archive.org' and url in registered:
+                if any(row.get(k)!=v for k,v in registered[url].items()):
+                    raise ValueError('Ficha de cine alterada')
                 continue
             if p.netloc == 'archive.org':
                 if url not in {'https://archive.org/download/'+latino.ARCHIVE+'/'+latino.quote(name,safe='') for name in latino.ARGENTINA}:
@@ -45,11 +51,16 @@ if __name__ == '__main__':
     print('Cine latinoamericano',report)
     for key in ('indexes','errors','checked'):
         stats[key]+=report[key]
+    films, checks = recientes.discover(data['items'] + rows, now // cinema.INTERVAL)
+    rows.extend(films)
+    print('Selección reciente',checks)
+    for key in ('indexes','errors','checked'):
+        stats[key]+=checks[key]
     if not stats['indexes']:
         raise RuntimeError('Ningún índice respondió. Se conserva el catálogo anterior.')
     added = cinema.merge(data, rows[:500-len(data['items'])])
     validate(data)
-    data.update(version=now, updated=now, release="6.7")
+    data.update(version=now, updated=now, release="6.8")
     print(dict(stats, added=added, films=len(data['items'])))
     body = json.dumps(data,ensure_ascii=False,indent=2)+'\n'
     if len(body.encode()) > 1800000:
