@@ -19,3 +19,7 @@ Se incorporan 29 títulos de 2019 a 2025 mediante archivos MP4 públicos de Inte
 ## Vmedia 6.9
 
 Los canales de YouTube se publican por separado en canales.json para conservar la compatibilidad. El importador consulta Atom y Media RSS, excluye episodios y avances por título y verifica oEmbed. La calidad es adaptativa y la reproducción depende del proveedor. Se conservan hasta 500 candidatos. El audio regional se etiqueta según el título. Los archivos de Internet Archive detectados por explorar.py pasan a revisión de licencia e idioma en el registro de Actions antes de incluirse manualmente. La búsqueda de PeerTube rota cinco términos adicionales cada ciclo.
+
+## Vmedia 7.0
+
+Se añaden Filmelier TV LATAM, TodoCine, Adrenalina Pura TV Latam, Cine Mexicano, PelícuLAT y Rugido Films. El orden favorece títulos recientes con año de la obra revisado y audio latino anunciado o producción local identificada. El campo published solo indica la publicación del video. La reproducción depende de la región y del reproductor oficial.

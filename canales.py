@@ -10,6 +10,17 @@ CHANNELS=['UCH6uKFPQcZLihwbnzxnw1dA','UCQJZ7iNyu1wBhwmkfB9lS5g',
  'UCLIPxE1nQC-mv3Mx3HusUoA','UCT8sz3CH4eJV43v9u93qXag',
  'UCNkmhE-0pWQN4Qe-ro4XuzQ','UCjxAHjQDfdtcD6AYOrQ6quQ',
  'UCa4IqGrq9TuFbUBdNpxHeKw','UCZ1SEglncZ8j3v7gygwH_gg','UCCncXpJXNt0rrR_mXNBhulQ']
+FILMELIER='UCgb9jxqqbAIeQ2XJa7L2JsA'
+ADRENALINA='UCzmWjMOI7_ycJ3JFAXSrM7A'
+MEXICO='UCVfDJV9G7Rbfo7dJRIKKanw'
+PELICULAT='UCJY7JmHLBUe5Ky9D1y1oDuw'
+TODO='UCNaBqvbgUDVSP3TLLolknwg'
+CHANNELS.extend([FILMELIER,ADRENALINA,MEXICO,PELICULAT,TODO,'UCBAUv-QdqJBgDRVLdQljxlg'])
+# Año de la película, nunca fecha de publicación del canal.
+YEARS={'TiPbWrTWX28':2022,'i26CpF7Cxek':2021,'ziNRJJf9Shk':2023,
+       'osdGQmwA4sA':2023,'9Qy0q75zUfI':2022,'suA5f310ivk':2021,
+       'qu3UDbJqHCI':2022,'0Oxsep43j4s':2023,'62SkNoxHqpI':2024,
+       'bWP4Mo6rWWA':2023,'cJUN6vtF0Jw':2024,'JC4ETlTpXKw':2020,'4ZvNTMomDZM':2023}
 def get(url):
     with urlopen(url,timeout=12) as r:
         b=r.read(1500001)
@@ -26,10 +37,23 @@ def entries(ch):
         if e.findtext('{*}channelId')!=ch or not re.fullmatch('[a-zA-Z0-9_-]{11}',vid):continue
         norm=normalize(title)
         if re.search(r'\b(trailer|teaser|shorts?|escena|parte|episodio|capitulo|t\d+|documental|resumen|serie|castellano|subtitulad\w*|clip|avance|concierto|temporada)\b',norm):continue
-        if not re.search(r'\b(pelicula completa|pelicula de|pelicula en|full movie|film completo)\b',norm):continue
+        if re.search(r'\b(en vivo|24 horas|directo|maraton|spot|teaser|escenas|avance|short|series)\b',norm):continue
+        if not re.search(r'\b(pelicula ranchera completa|pelicula completa|pelicula de|pelicula en|full movie|film completo)\b',norm):continue
+        clean=re.sub(r'^Estreno 20[0-9]{2} - ','',title,flags=re.I)
         name=re.split(r'\s*[|•]|\s+[-–—]\s+',title)[0].strip()
         if not name or normalize(name).startswith('pelicula'):name=title
-        rows.append(dict(video=vid,title=title,name=name,channel=author,latino='latino' in norm,published=e.findtext('{*}published','')))
+        desc=e.findtext('{*}group/{*}description','')
+        if ch==PELICULAT:
+            actual=re.search(r'\n🎬\s*([^\n]{2,85})',desc)
+            if not actual:continue
+            name=actual[1].strip()
+        if ch in (FILMELIER,ADRENALINA):
+            clean=re.sub(r'^Estreno 20[0-9]{2} - ','',title,flags=re.I)
+        name=re.split(r' con [A-ZÁÉÍÓÚ]{3}',name)[0].strip()
+        lang=bool(re.search(r'\blatino\b',norm)) or ch==MEXICO or vid in ('4ZvNTMomDZM','JC4ETlTpXKw')
+        row=dict(video=vid,title=title,name=name,channel=author,latino=lang,published=e.findtext('{*}published',''))
+        if vid in YEARS:row['year']=YEARS[vid]
+        rows.append(row)
     print(author,len(rows),flush=True)
     return rows
 
@@ -53,6 +77,6 @@ if __name__=='__main__':
         for x,ok in zip(fresh,pool.map(check,fresh)):
             if ok:known[x['video']]=x
     if not known:raise RuntimeError('Sin videos')
-    rows=sorted(known.values(),key=lambda x:(x['latino'],x['published']),reverse=True)[:500]
+    rows=sorted(known.values(),key=lambda x:(x.get('year',0)>=2020,x['latino'],x.get('year',0),x['published']),reverse=True)[:500]
     print('Candidatos',len(rows))
     p.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
