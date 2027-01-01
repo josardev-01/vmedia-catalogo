@@ -1,6 +1,6 @@
 {
   "name": "Vmedia Cine",
-  "version": 1798826319,
+  "version": 1798827131,
   "items": [
     {
       "id": "pt_a3f5928b-ef6b-4632-a005-7a3de308ada8",
@@ -1745,7 +1745,7 @@
       "added": 1798825072627
     }
   ],
-  "updated": 1798826319,
+  "updated": 1798827131,
   "revision": 3,
-  "release": "6.9"
+  "release": "7.0"
 }
