@@ -60,7 +60,7 @@ if __name__ == '__main__':
         raise RuntimeError('Ningún índice respondió. Se conserva el catálogo anterior.')
     added = cinema.merge(data, rows[:500-len(data['items'])])
     validate(data)
-    data.update(version=now, updated=now, release="7.0")
+    data.update(version=now, updated=now, release="7.1")
     print(dict(stats, added=added, films=len(data['items'])))
     body = json.dumps(data,ensure_ascii=False,indent=2)+'\n'
     if len(body.encode()) > 1800000:

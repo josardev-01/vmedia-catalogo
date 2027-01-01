@@ -16,11 +16,15 @@ MEXICO='UCVfDJV9G7Rbfo7dJRIKKanw'
 PELICULAT='UCJY7JmHLBUe5Ky9D1y1oDuw'
 TODO='UCNaBqvbgUDVSP3TLLolknwg'
 CHANNELS.extend([FILMELIER,ADRENALINA,MEXICO,PELICULAT,TODO,'UCBAUv-QdqJBgDRVLdQljxlg'])
+CHANNELS.extend(["UCL8GTtYrEmGpBc2W3P-w4Ig","UC4kR3HCF98GPTQmH60CXwDA","UCJB6rdSAggdYuiUENrAzvAQ","UCc4YMVGu3MygxfS74Jo9hhw"])
 # Año de la película, nunca fecha de publicación del canal.
 YEARS={'TiPbWrTWX28':2022,'i26CpF7Cxek':2021,'ziNRJJf9Shk':2023,
        'osdGQmwA4sA':2023,'9Qy0q75zUfI':2022,'suA5f310ivk':2021,
        'qu3UDbJqHCI':2022,'0Oxsep43j4s':2023,'62SkNoxHqpI':2024,
        'bWP4Mo6rWWA':2023,'cJUN6vtF0Jw':2024,'JC4ETlTpXKw':2020,'4ZvNTMomDZM':2023}
+YEARS.update({'xBX44Gx5-qg':2023,'ePE6DdMK5ek':2022,'ipLAWd0cmO8':2022,
+              'yitVEn3ohus':2020,'04T9upDkAmA':2022})
+
 def get(url):
     with urlopen(url,timeout=12) as r:
         b=r.read(1500001)
@@ -40,7 +44,7 @@ def entries(ch):
         if re.search(r'\b(en vivo|24 horas|directo|maraton|spot|teaser|escenas|avance|short|series)\b',norm):continue
         if not re.search(r'\b(pelicula ranchera completa|pelicula completa|pelicula de|pelicula en|full movie|film completo)\b',norm):continue
         clean=re.sub(r'^Estreno 20[0-9]{2} - ','',title,flags=re.I)
-        name=re.split(r'\s*[|•]|\s+[-–—]\s+',title)[0].strip()
+        name=re.split(r'\s*[|•]|\s+[-–—]\s+',clean)[0].strip()
         if not name or normalize(name).startswith('pelicula'):name=title
         desc=e.findtext('{*}group/{*}description','')
         if ch==PELICULAT:
@@ -48,8 +52,11 @@ def entries(ch):
             if not actual:continue
             name=actual[1].strip()
         if ch in (FILMELIER,ADRENALINA):
-            clean=re.sub(r'^Estreno 20[0-9]{2} - ','',title,flags=re.I)
-        name=re.split(r' con [A-ZÁÉÍÓÚ]{3}',name)[0].strip()
+            name=re.split(r' con [A-ZÁÉÍÓÚ]{3}',name)[0].strip()
+        if ch in CHANNELS[-4:]:
+            name=re.sub(r'\s*\((?:19|20)\d\d\)$','',name).strip()
+            name=re.sub(r'[\U0001F000-\U0001FAFF\u2600-\u27ff\ufe0f\u200d]+','',name).strip()
+            if not name or 'pelicula completa' in normalize(name):continue
         lang=bool(re.search(r'\blatino\b',norm)) or ch==MEXICO or vid in ('4ZvNTMomDZM','JC4ETlTpXKw')
         row=dict(video=vid,title=title,name=name,channel=author,latino=lang,published=e.findtext('{*}published',''))
         if vid in YEARS:row['year']=YEARS[vid]

@@ -23,3 +23,7 @@ Los canales de YouTube se publican por separado en canales.json para conservar l
 ## Vmedia 7.0
 
 Se añaden Filmelier TV LATAM, TodoCine, Adrenalina Pura TV Latam, Cine Mexicano, PelícuLAT y Rugido Films. El orden favorece títulos recientes con año de la obra revisado y audio latino anunciado o producción local identificada. El campo published solo indica la publicación del video. La reproducción depende de la región y del reproductor oficial.
+
+## Vmedia 7.1
+
+Se agregan Cine Emoción, Cine de Acción Total, RPLAY y Solo Películas Familiares. La selección incluye además enlaces anteriores a la ventana de novedades RSS verificados mediante oEmbed. Una fecha de publicación vacía significa que el dato no estaba disponible. El filtro desde 2022 usa el año de la obra, nunca la fecha de subida. La confirmación de oEmbed no implica disponibilidad regional ni calidad HD.
