@@ -260,6 +260,16 @@
     "audioBasis": "Español sin variante regional confirmada."
   },
   {
+    "video": "_fOYtmgMw7o",
+    "title": "EL JUICIO DEL PERRO | Comedia Dramática - Película en Español",
+    "name": "EL JUICIO DEL PERRO",
+    "channel": "Quiver Distribution Películas",
+    "latino": false,
+    "published": "2026-05-26T14:00:19+00:00",
+    "audioBasis": "Español sin variante regional confirmada.",
+    "year": 2024
+  },
+  {
     "video": "0Oxsep43j4s",
     "title": "Mars Express - Película completa en español - Película de acción| Adrenalina Pura TV",
     "name": "Mars Express",
@@ -1049,6 +1059,16 @@
     "latino": true,
     "published": "",
     "audioBasis": "Latino estimado por procedencia. Pista sin verificar."
+  },
+  {
+    "video": "96tgd33_cGU",
+    "title": "⚠️ ¡ACOSO SIN LÍMITES! John Travolta pierde el control por su ídolo | Película Completa ⚠️",
+    "name": "El fanático",
+    "channel": "Quiver Distribution Películas",
+    "latino": false,
+    "published": "2026-11-14T20:00:33+00:00",
+    "audioBasis": "Español sin variante regional confirmada.",
+    "year": 2019
   },
   {
     "video": "xwKe7eI646Q",
@@ -1972,16 +1992,6 @@
     "audioBasis": "Español sin variante regional confirmada."
   },
   {
-    "video": "96tgd33_cGU",
-    "title": "⚠️ ¡ACOSO SIN LÍMITES! John Travolta pierde el control por su ídolo | Película Completa ⚠️",
-    "name": "El fanático",
-    "channel": "Quiver Distribution Películas",
-    "latino": false,
-    "published": "2026-11-14T20:00:33+00:00",
-    "audioBasis": "Español sin variante regional confirmada.",
-    "year": 2019
-  },
-  {
     "video": "9fyFkcHpu-c",
     "title": "El Regreso de la Suburban Dorada | Película Completa en Español | Acción | @Todo_Cine",
     "name": "El Regreso de la Suburban Dorada",
@@ -2241,15 +2251,5 @@
     "latino": false,
     "published": "2026-05-30T21:00:00+00:00",
     "audioBasis": "Español sin variante regional confirmada."
-  },
-  {
-    "video": "_fOYtmgMw7o",
-    "title": "EL JUICIO DEL PERRO | Comedia Dramática - Película en Español",
-    "name": "EL JUICIO DEL PERRO",
-    "channel": "Quiver Distribution Películas",
-    "latino": false,
-    "published": "2026-05-26T14:00:19+00:00",
-    "audioBasis": "Español sin variante regional confirmada.",
-    "year": 2024
   }
 ]
