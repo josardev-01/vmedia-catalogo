@@ -15,3 +15,7 @@ La primera selección se comprobó desde una conexión identificada como paragua
 ## Selección 6.8
 
 Se incorporan 29 títulos de 2019 a 2025 mediante archivos MP4 públicos de Internet Archive sin clave. Las emisiones de Argentina de película pueden incluir presentación y entrevistas. GitHub almacena enlaces y metadatos. Cada ciclo contrasta los índices con seleccion.json y prueba el inicio y final de cuatro archivos por turno, además de los faltantes. Los nuevos títulos requieren revisión. La disponibilidad puede variar según la red.
+
+## Vmedia 6.9
+
+Los canales de YouTube se publican por separado en canales.json para conservar la compatibilidad. El importador consulta Atom y Media RSS, excluye episodios y avances por título y verifica oEmbed. La calidad es adaptativa y la reproducción depende del proveedor. Se conservan hasta 500 candidatos. El audio regional se etiqueta según el título. Los archivos de Internet Archive detectados por explorar.py pasan a revisión de licencia e idioma en el registro de Actions antes de incluirse manualmente. La búsqueda de PeerTube rota cinco términos adicionales cada ciclo.

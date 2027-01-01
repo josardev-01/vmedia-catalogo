@@ -99,7 +99,8 @@ def indexes(slot):
         else:
             query.update(categoryOneOf=2,isLocal='true')
         yield 'https://'+host+'/api/v1/videos?'+urlencode(query)
-    for q in (TERMS[0],TERMS[1+slot%7]):
+    terms=TERMS+('cine latinoamericano','largometraje mexicano','película uruguaya','película venezolana','ficción latina','cine boliviano','películas completas latino')
+    for q in (terms[0],*(terms[1+(slot+i)%(len(terms)-1)] for i in range(5))):
         yield 'https://sepiasearch.org/api/v1/search/videos?'+urlencode(dict(search=q,count=100,nsfw='false',durationMin=3600))
 
 RTVC='https://rtvcplay.co'
