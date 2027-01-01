@@ -8,7 +8,8 @@ from cinema import normalize
 
 CHANNELS=['UCH6uKFPQcZLihwbnzxnw1dA','UCQJZ7iNyu1wBhwmkfB9lS5g',
  'UCLIPxE1nQC-mv3Mx3HusUoA','UCT8sz3CH4eJV43v9u93qXag',
- 'UCNkmhE-0pWQN4Qe-ro4XuzQ','UCjxAHjQDfdtcD6AYOrQ6quQ']
+ 'UCNkmhE-0pWQN4Qe-ro4XuzQ','UCjxAHjQDfdtcD6AYOrQ6quQ',
+ 'UCa4IqGrq9TuFbUBdNpxHeKw','UCZ1SEglncZ8j3v7gygwH_gg','UCCncXpJXNt0rrR_mXNBhulQ']
 def get(url):
     with urlopen(url,timeout=12) as r:
         b=r.read(1500001)
